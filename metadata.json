@@ -1,0 +1,7 @@
+{
+  "name": "TruthLens - Recursive Research Tool",
+  "description": "A powerful AI research tool that extracts factual claims from documents and URLs, verifying them using Gemini 3 and Google Search grounding with visible 'AI Thinking' processes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
